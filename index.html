@@ -1,0 +1,155 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1249C9">
+  <title>Free Recharge Offers | Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="brand">
+      <span>📱</span>
+      <h1>Free Recharge Offers</h1>
+    </div>
+    <span class="demo-badge">Demo Mode</span>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <span class="tag">MOBILE RECHARGE DEMO</span>
+      <h2>Stay Connected</h2>
+      <p>Explore mobile recharge plans in one place.</p>
+      <p>This is a demonstration website.
+        No actual recharge is provided.</p>
+    </section>
+
+    <section class="card" id="login-section">
+      <h2>Welcome!</h2>
+      <p>Sign in to access your demo account and support.</p>
+      <button type="button" id="google-login">
+        Continue with Google
+      </button>
+      <p>Your Google account information is used
+        for authentication and account support.</p>
+    </section>
+
+    <section class="card">
+      <h2>Mobile Recharge</h2>
+
+      <form id="recharge-form">
+        <label for="mobile">Mobile Number</label>
+        <input
+          type="tel"
+          id="mobile"
+          inputmode="numeric"
+          maxlength="10"
+          pattern="[0-9]{10}"
+          placeholder="Enter 10-digit mobile number"
+          required>
+
+        <label for="operator">Select Operator</label>
+        <select id="operator" required>
+          <option value="">Choose operator</option>
+          <option value="Jio">Jio</option>
+          <option value="Airtel">Airtel</option>
+          <option value="Vi">Vi</option>
+          <option value="BSNL">BSNL</option>
+        </select>
+
+        <label for="plan">Select Demo Plan</label>
+        <select id="plan" required>
+          <option value="">Choose sample plan</option>
+          <option value="199">₹199 - Sample Plan</option>
+          <option value="299">₹299 - Sample Plan</option>
+          <option value="349">₹349 - Sample Plan</option>
+          <option value="499">₹499 - Sample Plan</option>
+        </select>
+
+        <button type="submit" disabled id="demo-submit">
+          Preview Demo Recharge
+        </button>
+      </form>
+
+      <p id="recharge-result" role="status"></p>
+    </section>
+
+    <section class="card referral">
+      <h2>🎁 Refer Your Friends</h2>
+      <p>Optionally share this demo website with
+        two friends on WhatsApp.</p>
+      <a class="whatsapp-btn"
+         href="https://wa.me/?text=Explore%20this%20mobile%20recharge%20demo%3A%20https%3A%2F%2Fanurag891.github.io%2Ffree-recharge-offers%2F"
+         target="_blank"
+         rel="noopener noreferrer">
+        Share on WhatsApp
+      </a>
+    </section>
+
+    <section class="card" id="profile-section" hidden>
+      <h2>My Profile</h2>
+      <p id="user-email"></p>
+
+      <label for="profile-phone">
+        Contact Mobile Number (Optional)
+      </label>
+
+      <input type="tel"
+             id="profile-phone"
+             inputmode="numeric"
+             maxlength="10"
+             pattern="[0-9]{10}">
+
+      <label>
+        <input type="checkbox" id="phone-consent">
+        I agree to save my contact number for
+        account support.
+      </label>
+
+      <button type="button" id="save-profile">
+        Save Profile
+      </button>
+
+      <button type="button" id="logout">
+        Sign Out
+      </button>
+    </section>
+
+    <section class="card" id="support-section" hidden>
+      <h2>Customer Support</h2>
+      <p>How can we help you?</p>
+
+      <label for="support-message">Your issue</label>
+      <textarea id="support-message"
+                maxlength="2000"
+                placeholder="Describe your issue"></textarea>
+
+      <button type="button" id="send-support">
+        Submit Request
+      </button>
+
+      <p id="support-result" role="status"></p>
+    </section>
+
+    <p id="app-status" role="status">
+      Demo website setup in progress.
+    </p>
+
+  </main>
+
+  <footer>
+    <p>Free Recharge Offers — Demo Website</p>
+    <p>No payment or actual recharge is provided.</p>
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+
+</body>
+          </html>
+          
