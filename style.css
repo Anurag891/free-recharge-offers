@@ -1,0 +1,274 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --primary: #1249c9;
+  --secondary: #3979ff;
+  --background: #f0f5ff;
+  --text: #17233c;
+  --muted: #64748b;
+  --green: #168743;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--background);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.header {
+  background: #ffffff;
+  padding: 16px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  box-shadow: 0 3px 15px rgba(0,0,0,.06);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand span {
+  font-size: 30px;
+}
+
+.brand h1 {
+  font-size: 20px;
+  color: var(--primary);
+}
+
+.demo-badge {
+  background: #e8efff;
+  color: #1249c9;
+  padding: 5px 12px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.container {
+  width: 92%;
+  max-width: 680px;
+  margin: 24px auto;
+}
+
+.hero {
+  background: linear-gradient(
+    135deg, #103ab0, #3979ff
+  );
+  color: white;
+  padding: 32px 22px;
+  border-radius: 24px;
+  margin-bottom: 22px;
+  box-shadow: 0 12px 30px rgba(18,73,201,.22);
+}
+
+.tag {
+  display: inline-block;
+  font-size: 11px;
+  letter-spacing: 1px;
+  background: rgba(255,255,255,.16);
+  padding: 7px 12px;
+  border-radius: 30px;
+}
+
+.hero h2 {
+  font-size: 34px;
+  margin: 12px 0;
+  line-height: 1.2;
+}
+
+.hero p {
+  font-size: 15px;
+  margin-top: 8px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e3eaf5;
+  padding: 24px;
+  margin-bottom: 20px;
+  border-radius: 20px;
+  box-shadow: 0 6px 22px rgba(25,55,110,.06);
+}
+
+.card h2 {
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+
+label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 16px 0 7px;
+}
+
+input:not([type="checkbox"]),
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #d7e0ef;
+  border-radius: 12px;
+  background: #f8faff;
+  color: var(--text);
+  font-family: inherit;
+  font-size: 16px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #3979ff;
+  outline-offset: 2px;
+}
+
+input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-right: 7px;
+  vertical-align: middle;
+  accent-color: var(--primary);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button,
+.whatsapp-btn {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 12px;
+  background: var(--primary);
+  color: white;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background .2s;
+}
+
+button:hover {
+  background: #1039a5;
+}
+
+button:disabled {
+  background: #cbd5e1;
+  color: #475569;
+  cursor: not-allowed;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid #3979ff;
+  outline-offset: 3px;
+}
+
+#google-login {
+  background: white;
+  color: #24324a;
+  border: 1px solid #d7e0ef;
+}
+
+#google-login:hover {
+  background: #f0f5ff;
+}
+
+.referral {
+  background: #f0fff5;
+  border-color: #c7eed4;
+}
+
+.whatsapp-btn {
+  background: #168743;
+}
+
+.whatsapp-btn:hover {
+  background: #116b35;
+}
+
+#logout {
+  background: #edf2f8;
+  color: #334155;
+}
+
+#app-status {
+  text-align: center;
+  font-size: 13px;
+  color: var(--muted);
+  padding: 12px;
+}
+
+footer {
+  background: #ffffff;
+  border-top: 1px solid #e3eaf5;
+  text-align: center;
+  padding: 24px 15px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+footer a {
+  color: var(--primary);
+  display: inline-block;
+  margin-top: 10px;
+}
+
+@media (max-width: 480px) {
+  .brand h1 {
+    font-size: 17px;
+  }
+
+  .hero h2 {
+    font-size: 29px;
+  }
+
+  .hero {
+    padding: 26px 20px;
+  }
+
+  .card {
+    padding: 19px;
+  }
+
+  .container {
+    margin: 16px auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
