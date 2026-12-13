@@ -10,27 +10,43 @@ document.addEventListener("DOMContentLoaded", async () => {
   let currentUser = null;
 
   // Demo Recharge Preview
-  get("demo-submit").disabled = false;
+  
+// Demo Recharge Status
 
-  get("recharge-form").addEventListener("submit", (e) => {
-    e.preventDefault();
+get("demo-submit").disabled = false;
 
-    const mobile = get("mobile").value.trim();
-    const operator = get("operator").value;
-    const plan = get("plan").value;
+get("recharge-form").addEventListener("submit", (e) => {
+  e.preventDefault();
 
-    if (!/^[0-9]{10}$/.test(mobile)) {
-      get("recharge-result").textContent =
-        "Enter a valid 10-digit mobile number.";
-      return;
-    }
+  const mobile = get("mobile").value.trim();
+  const operator = get("operator").value;
+  const plan = get("plan").value;
+  const result = get("recharge-result");
+  const button = get("demo-submit");
 
-    get("recharge-result").textContent =
-      "Demo preview: " + operator +
-      " | Sample plan: ₹" + plan +
-      " | Number: ******" + mobile.slice(-4) +
-      ". No actual recharge processed.";
-  });
+  if (!/^[0-9]{10}$/.test(mobile)) {
+    result.textContent = "Enter a valid mobile number.";
+    return;
+  }
+
+  if (!operator || !plan) {
+    result.textContent = "Select operator and plan.";
+    return;
+  }
+
+  button.disabled = true;
+  result.style.color = "#E69500";
+  result.textContent = "Demo Processing...";
+
+  setTimeout(() => {
+    result.style.color = "#16A34A";
+    result.textContent =
+      "Demo Successful! No actual recharge performed.";
+
+    button.disabled = false;
+  }, 2000);
+});
+
 
   // Supabase Configuration
   const SUPABASE_URL =
